@@ -1,0 +1,403 @@
+:root {
+    --pink: #eadfe1;
+    --sage: #8d9b6a;
+    --blue: #8a9ea7;
+    --beige: #dab692;
+    --brown: #8f5b34;
+    --cream: #fffaf4;
+    --text: #49382e;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--text);
+    background: var(--pink);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    animation: pageEnter 0.7s ease;
+}
+
+body.page-leaving {
+    opacity: 0;
+    transform: translateY(-18px);
+    transition: 0.6s ease;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 6%;
+    background: var(--pink);
+    border-bottom: 1px solid var(--beige);
+}
+
+.logo {
+    color: var(--brown);
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: var(--text);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: var(--brown);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--brown);
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1;
+}
+
+h2 {
+    font-size: 42px;
+}
+
+.eyebrow {
+    color: var(--brown);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.button,
+.social-button {
+    display: inline-block;
+    margin: 8px 6px 8px 0;
+    padding: 12px 22px;
+    color: var(--cream);
+    background: var(--brown);
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.button:hover,
+.social-button:hover {
+    color: var(--text);
+    background: var(--beige);
+    transform: translateY(-3px);
+}
+
+.welcome-screen {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100dvh;
+    place-items: center;
+    padding: 30px;
+    color: var(--cream);
+    text-align: center;
+    background:
+        linear-gradient(#8f5b3488, #8f5b3488),
+        url("images/welcome.jpg") center / cover no-repeat;
+}
+
+.welcome-content {
+    max-width: 750px;
+}
+
+.welcome-content h1 {
+    color: var(--cream);
+    font-size: clamp(48px, 8vw, 90px);
+}
+
+.welcome-content p {
+    font-size: 18px;
+}
+
+.hero-section,
+.marriage-section,
+.family-introduction {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 70px 9%;
+}
+
+.hero-section {
+    background: var(--pink);
+}
+
+.portrait-card {
+    padding: 12px;
+    text-align: center;
+    background: var(--cream);
+    box-shadow: 15px 15px var(--sage);
+}
+
+.portrait-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+.marriage-section,
+.family-introduction {
+    color: var(--cream);
+    background: var(--sage);
+}
+
+.marriage-section h2,
+.family-introduction h2 {
+    color: var(--cream);
+}
+
+.marriage-section img,
+.content-photo {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 7px solid var(--cream);
+    cursor: zoom-in;
+}
+
+.page-container,
+.remembrance-section,
+.music-section {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 42px;
+    background: var(--cream);
+}
+
+.remembrance-section {
+    text-align: center;
+}
+
+.music-section {
+    text-align: center;
+    background: var(--blue);
+}
+
+.music-section h2 {
+    color: var(--cream);
+}
+
+.music-section audio {
+    width: 100%;
+    max-width: 650px;
+}
+
+.artist-image {
+    width: 140px;
+    height: 140px;
+    border: 6px solid var(--cream);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.biodata-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.info-card,
+.timeline-item,
+.note-box,
+.quote-section,
+.closing-message,
+.clock-box {
+    margin: 25px 0;
+    padding: 25px;
+    background: #f3e9e7;
+    border-left: 5px solid var(--sage);
+}
+
+.info-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid var(--beige);
+    text-align: left;
+}
+
+.family-list {
+    padding: 25px 40px;
+    background: #f3e9e7;
+    border-left: 5px solid var(--sage);
+}
+
+.family-photos,
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.family-photos img,
+.gallery-grid img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border: 6px solid var(--cream);
+    box-shadow: 5px 5px var(--sage);
+    cursor: zoom-in;
+    transition: 0.4s ease;
+}
+
+.family-photos img:hover,
+.gallery-grid img:hover {
+    transform: scale(1.04);
+}
+
+.gallery-grid figure {
+    margin: 0;
+    background: var(--beige);
+}
+
+.gallery-grid figcaption {
+    padding: 10px;
+    text-align: center;
+}
+
+.video-card {
+    margin: 25px 0;
+    padding: 25px;
+    background: var(--beige);
+}
+
+.video-card video {
+    display: block;
+    width: 300px;
+    height: 430px;
+    max-width: 100%;
+    margin: auto;
+    object-fit: contain;
+    background: var(--blue);
+    border: 7px solid var(--cream);
+}
+
+footer {
+    padding: 28px;
+    color: var(--cream);
+    text-align: center;
+    background: var(--brown);
+}
+
+#currentTime,
+#welcomeTime {
+    color: var(--brown);
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+@keyframes pageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 750px) {
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .hero-section,
+    .marriage-section,
+    .family-introduction {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+    }
+
+    .page-container,
+    .remembrance-section,
+    .music-section {
+        margin: 25px 15px;
+        padding: 28px;
+    }
+
+    .biodata-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .family-photos,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .family-photos,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Smaller biodata photographs */
+.timeline-item .content-photo {
+    display: block;
+    width: 280px;
+    height: 180px;
+    max-width: 100%;
+    margin: 18px auto 0 0;
+    object-fit: cover;
+    border: 5px solid #fffaf4;
+    box-shadow: 5px 5px #8d9b6a;
+    cursor: zoom-in;
+    transition: transform 0.4s ease;
+}
+
+.timeline-item .content-photo:hover {
+    transform: scale(1.03);
+}
+
+@media (max-width: 600px) {
+    .timeline-item .content-photo {
+        width: 100%;
+        height: 190px;
+    }
+}
